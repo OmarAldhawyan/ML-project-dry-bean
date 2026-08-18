@@ -12,8 +12,10 @@ Classify a dry bean sample into one of seven varieties (`BARBUNYA`, `BOMBAY`, `C
 
 ## Contents
 
-- `Machine_Learning_Project (4).ipynb` — full analysis notebook
-- `Dry_Bean_Dataset.xlsx` — source dataset
+```
+notebooks/Machine_Learning_Project (4).ipynb   # full analysis notebook
+data/Dry_Bean_Dataset.xlsx                     # source dataset
+```
 
 ## Methodology
 
@@ -78,5 +80,5 @@ Both methods converge on the same three profiles: **small & round**, **medium & 
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn openpyxl
-jupyter notebook "Machine_Learning_Project (4).ipynb"
+jupyter notebook "notebooks/Machine_Learning_Project (4).ipynb"
 ```
